@@ -1,0 +1,18 @@
+# LangChain 生态（langchain 1.x 已装，这里补齐 community/experimental/ollama）
+langchain-community>=0.3.0
+langchain-experimental>=0.3.0
+langchain-ollama>=0.3.0
+
+# 数据库
+SQLAlchemy>=2.0
+pymysql>=1.1
+cryptography>=42          # MySQL caching_sha2_password 必需
+
+# Web 界面与可视化
+streamlit>=1.40
+plotly>=5.20
+
+# 工具
+python-dotenv>=1.0
+tabulate>=0.9
+pandas>=2.0

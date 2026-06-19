@@ -1,0 +1,18 @@
+# 环境与密钥
+.env
+*.db
+your_database.db
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# 系统
+.DS_Store
